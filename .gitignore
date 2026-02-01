@@ -1,0 +1,42 @@
+# Build generated
+build/
+DerivedData/
+
+# Xcode
+*.xcodeproj/project.xcworkspace/xcuserdata
+*.xcodeproj/xcuserdata
+*.xcodeproj/project.xcworkspace/contents.xcworkspacedata
+*.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+*.swp
+*.swo
+*~
+.DS_Store
+.profile
+
+# Archives
+*.xcarchive/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+logs/
+
+# User-specific
+*.pbxuser
+*.perspective
+*.perspectivev3
+*.mode1v3
+*.mode2v3
+*.rnf
+*.locks
+
+# App-specific
+OneCup/OneCup.xcworkspace/
+OneCup/Pods/
+Pods/
+
+# Simulator
+Library/Developer/CoreSimulator/

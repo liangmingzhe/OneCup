@@ -2,24 +2,34 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-	<key>UIApplicationSceneManifest</key>
+	<key>CFBundleDisplayName</key>
+	<string>One Cup Fit</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0.0</string>
+	<key>CFBundleVersion</key>
+	<string>02.01.01</string>
+	
+	<!-- 网络权限 -->
+	<key>NSAppTransportSecurity</key>
 	<dict>
-		<key>UIApplicationSupportsMultipleScenes</key>
-		<false/>
-		<key>UISceneConfigurations</key>
-		<dict>
-			<key>UIWindowSceneSessionRoleApplication</key>
-			<array>
-				<dict>
-					<key>UISceneConfigurationName</key>
-					<string>Default Configuration</string>
-					<key>UISceneDelegateClassName</key>
-					<string>$(PRODUCT_MODULE_NAME).SceneDelegate</string>
-					<key>UISceneStoryboardFile</key>
-					<string>Main</string>
-				</dict>
-			</array>
-		</dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
 	</dict>
+	
+	<!-- 相机权限 -->
+	<key>NSCameraUsageDescription</key>
+	<string>用于拍摄头像照片</string>
+	
+	<!-- 相册权限 -->
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>用于保存头像到相册</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>用于选择头像照片</string>
+	
+	<!-- 位置权限 -->
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>用于记录饮品购买位置</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>用于持续记录饮品购买位置</string>
 </dict>
 </plist>
